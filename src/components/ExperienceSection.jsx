@@ -6,9 +6,9 @@ export default function ExperienceSection() {
     {
       role: "Web Development Intern",
       company: "Vizhi XR",
-      location: "Madurai, India",
-      duration: "APRIL 2026 – JUNE 2026",
-      certificateLink: "https://drive.google.com/file/d/1hIcUd8RERvNORvms1dBDTOzR773nf5f2/view?usp=drivesdk",
+      location: "Nagercoil, India",
+      duration: "MAY 2026 - OCTOBER 2026",
+      certificateLink: "https://drive.google.com/file/d/1dNVaEf3k_h7CevBPZfw-ktmW8YZyRJrW/view?usp=drive_link",
       highlights: [
         "Developed and enhanced responsive web applications using React.js, Node.js, and MongoDB, improving mobile responsiveness, refining UI, and ensuring a seamless experience across devices.",
         "Implemented and integrated JWT Authentication for secure user access, while debugging, testing, and resolving front-end issues to improve application reliability and performance.",
@@ -20,7 +20,7 @@ export default function ExperienceSection() {
   return (
     <section id="experience" className="py-20 border-b border-portfolio-border px-6 md:px-12 bg-portfolio-bg">
       <div className="max-w-7xl mx-auto space-y-16">
-        
+
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-baseline justify-between gap-4 border-b border-portfolio-border pb-6">
           <div className="flex items-center gap-3">
@@ -54,7 +54,7 @@ export default function ExperienceSection() {
                   {exp.location}
                 </span>
                 <span className="font-space text-[9px] tracking-[0.1em] text-portfolio-secondary/70 uppercase block">
-                  Duration // 2 Month
+                  Duration // 6 Month
                 </span>
               </div>
 
